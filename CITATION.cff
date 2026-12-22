@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: sb-heists
+repository-code: https://github.com/ASSERT-KTH/sb-heists
+authors:
+- family-names: Bobadilla
+  given-names: Sofia
+- family-names: Jin
+  given-names: Monica
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: Do Automated Fixes Truly Mitigate Smart Contract Exploits?
+  authors:
+  - family-names: Bobadilla
+    given-names: Sofia
+  - family-names: Jin
+    given-names: Monica
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2026
+  journal: IEEE Transactions on Software Engineering
+  doi: 10.1109/TSE.2025.3618123
+  url: https://arxiv.org/abs/2501.04600
+  identifiers:
+  - type: other
+    value: arXiv:2501.04600
